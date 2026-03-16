@@ -1,0 +1,67 @@
+.header{
+    display:flex;
+    align-items:center;
+    padding:15px 60px;
+    background:#f3f3f3;
+    justify-content: space-between;
+}
+
+
+.logo{
+    width:80px;
+
+}
+
+
+.nav{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:15px;
+}
+
+
+
+.link{
+    text-decoration:none;
+    color:#2c6fa3;
+    font-size:20px;
+    font-weight: 700;
+
+}
+
+
+.buttons{
+    display:flex;
+    gap:5px;
+}
+
+
+.divbotoes{
+    display:flex;
+    gap:20px;
+}
+
+.cadastro{
+    padding:8px 22px;
+    border-radius:50px;
+    border:3px solid #f69b2f;
+    background:white;
+    color:orange;
+    font-weight:600;
+    cursor:pointer;
+    font-size: 20px;
+}
+
+.login{
+    padding:8px 22px;
+    border-radius:50px;
+    border:none;
+    background: #067cbf;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    font-size: 20px;
+    width: 130px;
+    height: auto;
+}

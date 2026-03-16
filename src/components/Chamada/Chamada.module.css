@@ -1,0 +1,33 @@
+.rosaClaro {
+    background-color: #FFD4E0;
+    padding: 5vw;
+    border-radius: 0 2vw 2vw 0;
+}
+
+.rosaMedio {
+    background-color: #F77CA8;
+    border-radius: 2vw;
+
+}
+
+.rosaEscuro {
+    background-color: #F65682;
+    border-radius: 2vw 0 0 2vw;
+
+}
+
+/* div div {
+    height: 30vw;
+} */
+
+h4 {
+    color: #F65682;
+    font-size: 4vw;
+    font-weight: bolder;
+    text-align: start;
+}
+
+p {
+    max-width: 30vw;
+    font-size: 1.25vw;
+}
